@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>הצעת מחיר לטיול מאורגן לדרום איטליה ופוליה</title>
+  <meta name="description" content="טיול מאורגן לדרום איטליה ופוליה - הצעת מחיר, מסלול, טיסות, מלונות ומידע חשוב." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 id="title"></h1>
+      <p id="subtitle" class="lead"></p>
+      <div class="hero__cta">
+        <a href="#price" class="button button--primary">בדוק זמינות</a>
+        <a href="#itinerary" class="button button--secondary">מסלול הטיול</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <aside id="price" class="price-box card">
+      <div class="price-box__header">
+        <div class="price-box__amount">
+          <span class="price-box__currency">$</span>
+          <span id="price-amount">1240</span>
+        </div>
+        <div class="price-box__per" id="price-per"></div>
+      </div>
+      <button class="button button--primary button--block" id="cta-book">שריין מקום</button>
+      <small class="price-box__note">המחיר בדולר ארה"ב</small>
+      <div class="divider"></div>
+      <div class="mini-includes">
+        <ul id="mini-includes-list" class="icon-list"></ul>
+      </div>
+    </aside>
+
+    <section class="content">
+      <section class="card" id="includes-section">
+        <h2>מה כלול</h2>
+        <ul id="includes-list" class="icon-list"></ul>
+      </section>
+
+      <section class="card" id="excludes-section">
+        <h2>מה לא כלול</h2>
+        <ul id="excludes-list" class="icon-list icon-list--negative"></ul>
+      </section>
+
+      <section class="card" id="flight-section">
+        <h2>פרטי טיסות</h2>
+        <div class="flight-grid">
+          <article class="flight-card" id="outbound-card"></article>
+          <article class="flight-card" id="return-card"></article>
+        </div>
+      </section>
+
+      <section class="card" id="itinerary">
+        <h2>מסלול הטיול</h2>
+        <div id="itinerary-list" class="accordion"></div>
+      </section>
+
+      <section class="card" id="hotels">
+        <h2 id="hotels-title">בתי מלון</h2>
+        <div id="hotels-list" class="hotels-grid"></div>
+        <small id="hotels-note" class="muted"></small>
+      </section>
+
+      <section class="card" id="optional-tours">
+        <h2 id="optional-tours-title">סיורי בחירה</h2>
+        <div id="optional-tours-list" class="tours-grid"></div>
+      </section>
+
+      <section class="card" id="gallery">
+        <h2>גלריה</h2>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </section>
+
+      <section class="card" id="general-info">
+        <h2 id="general-info-title">מידע כללי וחשוב</h2>
+        <dl id="general-info-list" class="info-list"></dl>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p id="footer-note"></p>
+      <p class="credits">תמונות מאתר Unsplash – להמחשה בלבד.</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="חזרה למעלה">↑</button>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
